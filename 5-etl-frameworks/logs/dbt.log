@@ -1,0 +1,61 @@
+[0m18:54:31.870103 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f244df0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x110c34130>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x110c34d00>]}
+
+
+============================== 18:54:31.877400 | 56ecaee2-a308-4bf1-b27a-e0307f2b3c38 ==============================
+[0m18:54:31.877400 [info ] [MainThread]: Running with dbt=1.8.6
+[0m18:54:31.878356 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/Users/vajolukic/.dbt', 'debug': 'False', 'warn_error': 'None', 'log_path': 'logs', 'version_check': 'True', 'fail_fast': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'introspect': 'True', 'log_format': 'default', 'invocation_command': 'dbt init dbt_example_project', 'target_path': 'None', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m18:54:31.904223 [warn ] [MainThread]: [ConfigFolderDirectory]: Unable to parse dict {'dir': PosixPath('/Users/vajolukic/.dbt')}
+[0m18:54:31.904919 [info ] [MainThread]: Creating dbt configuration folder at 
+[0m18:54:31.907115 [debug] [MainThread]: Starter project path: /Users/vajolukic/my-products/venv/lib/python3.9/site-packages/dbt/include/starter_project
+[0m18:54:31.916574 [info ] [MainThread]: 
+Your new dbt project "dbt_example_project" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m18:54:31.917274 [info ] [MainThread]: Setting up your profile.
+[0m18:55:53.046510 [info ] [MainThread]: Profile dbt_example_project written to /Users/vajolukic/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m18:55:53.048776 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 81.28266, "process_user_time": 1.86509, "process_kernel_time": 0.34411, "process_mem_max_rss": "90112000", "process_in_blocks": "0", "process_out_blocks": "0"}
+[0m18:55:53.049805 [debug] [MainThread]: Command `dbt init` succeeded at 18:55:53.049628 after 81.28 seconds
+[0m18:55:53.050579 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f244df0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x110fa2c70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x110c34130>]}
+[0m18:55:53.051286 [debug] [MainThread]: Flushing usage events
+[0m13:00:32.787716 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10db6fdc0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f560130>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f560460>]}
+
+
+============================== 13:00:32.793708 | a204cf68-d156-4f3e-a5d9-00ff50a98a47 ==============================
+[0m13:00:32.793708 [info ] [MainThread]: Running with dbt=1.8.6
+[0m13:00:32.794506 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '/Users/vajolukic/.dbt', 'version_check': 'True', 'fail_fast': 'False', 'log_path': 'logs', 'warn_error': 'None', 'debug': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'log_format': 'default', 'invocation_command': 'dbt init dbt_ecommerce_project', 'introspect': 'True', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'send_anonymous_usage_stats': 'True'}
+[0m13:00:32.816287 [debug] [MainThread]: Starter project path: /Users/vajolukic/my-products/venv/lib/python3.9/site-packages/dbt/include/starter_project
+[0m13:00:32.824656 [info ] [MainThread]: 
+Your new dbt project "dbt_ecommerce_project" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m13:00:32.825228 [info ] [MainThread]: Setting up your profile.
+[0m13:01:24.040201 [info ] [MainThread]: Profile dbt_ecommerce_project written to /Users/vajolukic/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m13:01:24.042388 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 51.348167, "process_user_time": 1.776874, "process_kernel_time": 0.286739, "process_mem_max_rss": "90660864", "process_in_blocks": "0", "process_out_blocks": "0"}
+[0m13:01:24.043403 [debug] [MainThread]: Command `dbt init` succeeded at 13:01:24.043230 after 51.35 seconds
+[0m13:01:24.044059 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10db6fdc0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f5f8cd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f5b4eb0>]}
+[0m13:01:24.044723 [debug] [MainThread]: Flushing usage events
+[0m13:01:29.382465 [debug] [MainThread]: Error sending anonymous usage statistics. Disabling tracking for this execution. If you wish to permanently disable tracking, see: https://docs.getdbt.com/reference/global-configs#send-anonymous-usage-stats.
